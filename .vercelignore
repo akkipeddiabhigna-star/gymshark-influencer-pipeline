@@ -1,0 +1,13 @@
+# Keep the Vercel bundle small: only the web app, its data, skills, RAG and utils ship.
+ui/design-system-reference/
+tests/
+presentation_slides/
+automations/
+mcp_servers/
+scripts/
+.claude/
+.github/
+*.pdf
+*.qmd
+*.ipynb
+.venv/
