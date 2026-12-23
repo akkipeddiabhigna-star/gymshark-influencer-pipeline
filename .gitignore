@@ -23,7 +23,7 @@ __pycache__
 # but DO track the orchestrator's source HTML template (rendered at request time)
 !scripts/orchestrator_ui.html
 # track the frontend UI source
-!frontend/index.html
+!ui/frontend/index.html
 
 # Others
 Makefile
